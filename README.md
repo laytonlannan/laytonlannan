@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Layton!
 
-<!--
-**laytonlannan/laytonlannan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of North Georgia with experience in Python and Java. I'm actively building new projects to strengthen my skills, explore new concepts, and grow as a developer.
 
-Here are some ideas to get you started:
+## 🔧 Skills & Technologies
+- Python  
+- Java  
+- VS Code  
+- Git & GitHub  
+- LeetCode (problem-solving practice)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+I'm currently creating beginner Python projects such as calculators, mini-games, and practice applications. Each project helps me develop a deeper understanding of programming fundamentals and problem-solving.
+
+I also practice coding challenges on **LeetCode** to improve my algorithmic thinking, data structures knowledge, and technical interview skills.
+
+## 🤝 Collaboration
+I'm open to collaborating on beginner-friendly projects. I'm always interested in learning from more experienced developers who are willing to share knowledge, mentor, or provide feedback.
+
+## 💬 Ask Me About
+- My current projects  
+- Python or Java basics  
+- How I'm learning and improving as a new developer  
+- My LeetCode progress and problem-solving approach  
+
+## 📫 Contact
+Feel free to reach out!  
+**Email:** layton.lannan@gmail.com  
+
+## 🌐 Pronouns
+He/Him
