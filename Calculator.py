@@ -17,7 +17,7 @@ elif choose == '-':
 
 # If the user chooses modulus, calculate the remainder of the division.
 elif choose == '%':
-    print(first_number % second_number)
+    print(first_number / second_number)
 
 # If the user chooses multiplication, multiply both numbers.
 elif choose == '*':
@@ -26,5 +26,6 @@ elif choose == '*':
 # If the input is none of the valid operations, show an error message.
 else:
     print("Invalid input")
+
 
 
