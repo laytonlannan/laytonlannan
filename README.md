@@ -7,7 +7,7 @@ I'm a Computer Science student at the University of North Georgia with experienc
 - Java  
 - VS Code  
 - Git & GitHub  
-- LeetCode (problem-solving practice)
+- Swift
 
 ## 🚀 What I'm Working On
 I'm currently creating beginner Python projects such as calculators, mini-games, and practice applications. Each project helps me develop a deeper understanding of programming fundamentals and problem-solving.
